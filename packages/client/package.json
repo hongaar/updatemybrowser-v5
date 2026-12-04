@@ -18,8 +18,8 @@
     "build:clean": "tsc --build --clean",
     "build:watch": "tsc --build --watch",
     "prepublish": "yarn build",
-    "test": "NODE_OPTIONS='--loader=ts-node/esm --no-warnings' node --test test/*.test.ts",
-    "cache-docs": "NODE_OPTIONS='--loader=ts-node/esm --no-warnings' node scripts/cache-docs.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "cache-docs": "node --import tsx scripts/cache-docs.ts",
     "cache-docs:with-draft": "NODE_ENV=development yarn cache-docs"
   },
   "devDependencies": {
@@ -30,7 +30,7 @@
     "dotenv": "16.3.1",
     "fs-extra": "11.1.1",
     "sort-json": "2.0.1",
-    "ts-node": "10.9.1",
+    "tsx": "^4.23.15",
     "typescript": "5.3.2"
   },
   "moker": {
