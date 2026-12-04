@@ -1,10 +1,9 @@
 import "dotenv/config";
 
 import { command, program } from "bandersnatch";
-import { setUncaughtExceptionCaptureCallback } from "node:process";
 import * as commands from "./updaters/index.js";
 
-setUncaughtExceptionCaptureCallback(console.error);
+process.on("uncaughtException", console.error);
 
 const update = command("update");
 

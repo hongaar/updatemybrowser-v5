@@ -18,9 +18,9 @@
     "build:clean": "tsc --build --clean",
     "build:watch": "tsc --build --watch",
     "prepublish": "yarn build",
-    "test": "NODE_OPTIONS='--loader=ts-node/esm --no-warnings' node --test test/*.test.ts",
-    "test:watch": "NODE_OPTIONS='--loader=ts-node/esm --no-warnings' node --test --watch test/*.test.ts",
-    "start": "NODE_OPTIONS='--loader=ts-node/esm --no-warnings' node src/cli.ts"
+    "test": "node --import tsx --test test/*.test.ts",
+    "test:watch": "node --import tsx --test --watch test/*.test.ts",
+    "start": "node --import tsx src/cli.ts"
   },
   "dependencies": {
     "@updatemybrowser/client": "workspace:*",
@@ -34,7 +34,7 @@
     "@types/node": "20.9.2",
     "@types/semver": "^7.5.5",
     "dotenv": "16.3.1",
-    "ts-node": "10.9.1",
+    "tsx": "^4.23.15",
     "typescript": "5.3.2"
   },
   "moker": {
