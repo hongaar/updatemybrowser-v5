@@ -12,3 +12,8 @@ node_modules
 
 # typescript
 *.tsbuildinfo
+
+# env
+.env
+.env.*
+!.env.example
