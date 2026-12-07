@@ -26,15 +26,17 @@ jobs:
           echo "Is dependabot: ${{ github.actor == 'dependabot[bot]' }}"
           echo "Is github-actions: ${{ github.actor == 'github-actions[bot]' }}"
           echo "Is browserslist-update branch: ${{ github.head_ref == 'browserslist-update' }}"
+          echo "Is repo owner (GH_PAT): ${{ github.actor == github.repository_owner }}"
           echo "Is chore/update branch: ${{ github.head_ref == 'chore/update' }}"
-          echo "Overall condition result: ${{ github.actor == 'dependabot[bot]' || (github.actor == 'github-actions[bot]' && (github.head_ref == 'browserslist-update' || github.head_ref == 'chore/update')) }}"
+          echo "Overall condition result: ${{ github.actor == 'dependabot[bot]' || (github.actor == 'github-actions[bot]' && (github.head_ref == 'browserslist-update' || github.head_ref == 'chore/update')) || (github.actor == github.repository_owner && github.head_ref == 'chore/update') }}"
           echo "=== END DEBUG ==="
 
       - name: Auto-merge PR (with debug logging)
         if:
           ${{ github.actor == 'dependabot[bot]' || (github.actor ==
           'github-actions[bot]' && (github.head_ref == 'browserslist-update' ||
-          github.head_ref == 'chore/update')) }}
+          github.head_ref == 'chore/update')) || (github.actor ==
+          github.repository_owner && github.head_ref == 'chore/update') }}
         run: |
           echo "=== EXECUTING AUTO-MERGE ==="
           echo "This PR meets the conditions for auto-merge"
