@@ -5,9 +5,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-07T15:31:26Z",
     _id: "07a00872-21f9-4a4d-81d4-51d42cf2491f",
-    _rev: "ookNLRdALho2ZtyjdrNadz",
+    _rev: "fJk1S8LWBoh0AujytOD1Kx",
     _type: "browser",
-    _updatedAt: "2025-12-16T03:43:43Z",
+    _updatedAt: "2026-11-02T11:11:14Z",
     description: [
       {
         _key: "en",
@@ -610,7 +610,7 @@ export const browsers: Browser[] = [
         _key: "de",
         _type: "internationalizedArrayTextValue",
         value:
-          "Opera ist ein kostenloser proprietärer Webbrowser des norwegischen Unternehmens Opera Software. Opera basierte bis einschließlich Version 12.18 auf der eigenen Browser-Engine Presto. Seit der 2013 freigegebenen Version 15 nutzt er die Browser-Engine der jeweils aktuellen Version des Webbrowsers Chromium. Opera ist für viele Plattformen verfügbar. Opera Software wurde 1995 in Norwegen von dem Isländer Jon Stephenson von Tetzchner und Geir Ivarsøy gegründet.",
+          "Opera ist ein kostenloser proprietärer Webbrowser des ursprünglich norwegischen Unternehmens Opera Software. Opera basierte bis einschließlich Version 12.18 auf der eigenen Browser-Engine Presto. Seit der 2013 freigegebenen Version 15 nutzt er die Browser-Engine der jeweils aktuellen Version des Webbrowsers Chromium. Opera ist für viele Plattformen verfügbar. Opera Software wurde 1995 in Norwegen von dem Isländer Jon Stephenson von Tetzchner und Geir Ivarsøy gegründet.",
       },
       {
         _key: "hi",
@@ -697,9 +697,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-07T15:38:17Z",
     _id: "25be1aa6-c771-4b3f-b5f9-6bdcf391cb7b",
-    _rev: "QtTvpLJc1hsKCELKLzhm7d",
+    _rev: "2ZJhe3iHpi3qZtnuRhdbTe",
     _type: "browser",
-    _updatedAt: "2025-11-04T03:33:23Z",
+    _updatedAt: "2026-11-02T11:11:15Z",
     description: [
       {
         _key: "en",
@@ -1047,37 +1047,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Samsung Internet is a web browser developed by Samsung Electronics. It was made by the company as a basic mobile browser for the Samsung Galaxy Android-based devices, and it has also been released for Windows. The browser is based on Chromium.",
-      },
-      {
-        _key: "nl",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Samsung Internet Browser is een mobiele webbrowser voor smartphones en tablets, ontwikkeld door Samsung Electronics. De browser, die gebaseerd is op het open-source Chromium-project, wordt voor-geïnstalleerd op Samsung Galaxy-apparaten en kan sinds 2015 gedownload worden vanuit de Google Play.",
-      },
-      {
-        _key: "fr",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Samsung Internet pour Android est un navigateur web mobile pour les smartphones et les tablettes développé par Samsung. Il est basé sur le projet open-source Chromium et est préinstallé sur les appareils Samsung Galaxy. Il est disponible au téléchargement sur le Google Play Store depuis 2015. Samsung a estimé qu'il avait autour de 400 millions d'utilisateurs actifs par mois en 2016. Selon StatCounter, il avait une part de marché de près de 4.98% autour de mai 2018.",
-      },
-      {
-        _key: "id",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Samsung Internet Browser adalah peramban web seluler untuk ponsel pintar dan tablet yang dikembangkan oleh Samsung Electronics. Sejak 2015, peramban ini tersedia untuk diunduh dari Google Play. Samsung memperkirakan terdapat 400 juta pengguna aktif bulanan pada 2016.",
-      },
-      {
-        _key: "ru",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Samsung Internet Browser — разработанный компанией Samsung мобильный веб-браузер для смартфонов и планшетов, основанный на проекте Chromium с открытым исходным кодом. Предварительно установлен на устройствах Samsung Galaxy.",
-      },
-      {
-        _key: "es",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Samsung Internet Browser es un navegador web móvil para teléfonos inteligentes y tabletas desarrollado por Samsung Electronics. Se basa en el proyecto Chromium de código abierto. Está preinstalado en dispositivos Samsung Galaxy. Desde 2015, ha estado disponible para su descarga desde Google Play, y recientemente también está disponible para su reloj inteligente basado en Tizen a través de Samsung Galaxy Store. Samsung estimó que tenía alrededor de 400 millones de usuarios activos mensuales en 2016. Según StatCounter, tenía una cuota de mercado de alrededor del 4,98% alrededor de mayo de 2018.",
+          "Samsung Browser is a web browser developed by Samsung Electronics. It was made by the company as a basic mobile browser for the Samsung Galaxy series of Android-based smartphones, has been included on smart TVs, and in March 2026 was also released for Windows 10 and later. The browser is based on Chromium.",
       },
     ],
     vendor: "Samsung",
@@ -1087,39 +1057,14 @@ export const browsers: Browser[] = [
         _type: "internationalizedArrayUrlValue",
         value: "https://en.wikipedia.org/wiki/Samsung_Internet",
       },
-      {
-        _key: "nl",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://nl.wikipedia.org/wiki/Samsung_Internet",
-      },
-      {
-        _key: "fr",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://fr.wikipedia.org/wiki/Samsung_Internet",
-      },
-      {
-        _key: "id",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://id.wikipedia.org/wiki/Samsung_Internet",
-      },
-      {
-        _key: "ru",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://ru.wikipedia.org/wiki/Samsung_Internet_Browser",
-      },
-      {
-        _key: "es",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://es.wikipedia.org/wiki/Samsung_Internet",
-      },
     ],
   },
   {
     _createdAt: "2023-10-19T15:54:10Z",
     _id: "278c02c3-76d4-4011-a543-39ca003ff1ee",
-    _rev: "Aw9MlzIyUdmV3ABBZYmwzD",
+    _rev: "etugMJztQrwwR716LtH0Dh",
     _type: "browser",
-    _updatedAt: "2025-10-23T03:28:57Z",
+    _updatedAt: "2026-12-01T21:08:10Z",
     description: [
       {
         _key: "en",
@@ -1436,7 +1381,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Chromium is a free and open-source web browser project, primarily developed and maintained by Google. It is a widely used codebase, providing the vast majority of code for Google Chrome and many other browsers, including Microsoft Edge, Samsung Internet, and Opera. The code is also used by several app frameworks.",
+          "Chromium is a free and open-source web browser project, primarily developed and maintained by Google. It is a widely used codebase, providing the vast majority of code for Google Chrome and many other browsers, including Microsoft Edge, Samsung Browser, and Opera. The code is also used by several app frameworks.",
       },
       {
         _key: "nl",
@@ -1448,7 +1393,7 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Chromium est un navigateur web libre développé par l’organisation Chromium Project créée par Google en 2008. Chromium sert de base à plusieurs autres navigateurs, dont certains open-source (Brave…) et d'autres propriétaires.",
+          "Chromium est un navigateur web libre développé par l’organisation Chromium Project créée par Google en 2008. Chromium sert de base à plusieurs autres navigateurs, dont certains open source (Brave…) et d'autres propriétaires.",
       },
       {
         _key: "de",
@@ -1472,7 +1417,7 @@ export const browsers: Browser[] = [
         _key: "ru",
         _type: "internationalizedArrayTextValue",
         value:
-          "Chromium — веб-браузер с открытым исходным кодом, разрабатываемый сообществом The Chromium Authors, компанией Google и некоторыми другими компаниями. По утверждению разработчиков, Chromium предназначен для предоставления пользователям быстрого, безопасного и надёжного доступа в Интернет, а также удобной платформы для веб-приложений. На основе Chromium создан браузер Google Chrome, а также ряд других альтернативных веб-обозревателей.",
+          "Chromium — браузер с открытым исходным кодом, разрабатываемый сообществом The Chromium Authors, компанией Google и некоторыми другими компаниями. По утверждению разработчиков, Chromium предназначен для предоставления пользователям быстрого, безопасного и надёжного доступа в Интернет, а также удобной платформы для веб-приложений. На основе Chromium создан браузер Google Chrome, а также ряд других альтернативных веб-обозревателей.",
       },
       {
         _key: "es",
@@ -1529,9 +1474,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-07T15:24:58Z",
     _id: "5bf6e125-2a7f-4912-8dfb-bdf9e521b5e0",
-    _rev: "P8wOZ9kagaSlA6ZoW7fc2r",
+    _rev: "UwMs5vWJgtDHpzn4F5giJq",
     _type: "browser",
-    _updatedAt: "2025-11-15T03:32:29Z",
+    _updatedAt: "2026-11-08T10:26:36Z",
     description: [
       {
         _key: "en",
@@ -1943,7 +1888,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          'Mozilla Firefox, or simply Firefox, is a free and open-source web browser developed by the Mozilla Foundation and its subsidiary, the Mozilla Corporation. It uses the Gecko rendering engine to display web pages, which implements current and anticipated web standards. Firefox is available for Windows 10 or later versions of Windows, macOS, and Linux. Its unofficial ports are available for various Unix and Unix-like operating systems, including FreeBSD, OpenBSD, NetBSD, and other operating systems, such as ReactOS. It is the default, pre-installed browser on Debian, Ubuntu, and other Linux distros. Firefox is also available for Android and iOS. However, as with all other iOS web browsers, the iOS version uses the WebKit layout engine instead of Gecko due to platform requirements. An optimized version was also available on the Amazon Fire TV as one of the two main browsers available with Amazon\'s Silk Browser, until April 30, 2021, when Firefox would be discontinued on that platform. Firefox is the spiritual successor of Netscape Navigator, as the Mozilla community was created by Netscape in 1998, before its acquisition by AOL. Firefox was created in 2002 under the codename "Phoenix" by members of the Mozilla community who desired a standalone browser rather than the Mozilla Application Suite bundle. During its beta phase, it proved to be popular with its testers and was praised for its speed, security, and add-ons compared to Microsoft\'s then-dominant Internet Explorer 6. It was released on November 9, 2004, and challenged Internet Explorer\'s dominance with 60 million downloads within nine months. In November 2017, Firefox began incorporating new technology under the code name "Quantum" to promote parallelism and a more intuitive user interface.',
+          "Mozilla Firefox, or simply Firefox, is a free and open-source web browser developed by the Mozilla Foundation and its subsidiary, the Mozilla Corporation. It uses the Gecko rendering engine to display web pages, which implements current and anticipated web standards. The software is available for Windows, macOS, and Linux systems, as well as a mobile version for Android and iOS, with unofficial ports for other platforms such as Oracle Solaris and OpenIndiana.",
       },
       {
         _key: "nl",
@@ -1955,19 +1900,19 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Mozilla Firefox [mɒˈzɪlə ˈfaɪɚfɑks] est un navigateur web libre et gratuit disponible pour PC et mobiles, développé et distribué par la Mozilla Foundation depuis 2003, avec l'aide de milliers de bénévoles. L'entreprise Mozilla Corporation est créée en 2005 pour se charger du développement.",
+          "Mozilla Firefox ou simplement Firefox, prononcé en français [fa.jœʁ.fɔks], est un navigateur web libre disponible pour ordinateurs et mobiles, développé et distribué par la Mozilla Foundation depuis 2003, avec l'aide de milliers de bénévoles. L'entreprise Mozilla Corporation est créée en 2005 pour se charger du développement.",
       },
       {
         _key: "de",
         _type: "internationalizedArrayTextValue",
         value:
-          "Mozilla Firefox, kurz Firefox genannt, ist ein freier Webbrowser des Mozilla-Projektes. Er wurde im September 2002 veröffentlicht. Firefox hatte seinen höchsten weltweiten Marktanteil 2009 mit etwa 32 %, seitdem ist er auf etwa 2,4 % im Juni 2025 gefallen.",
+          "Mozilla Firefox, kurz Firefox genannt, ist ein freier Webbrowser des Mozilla-Projektes. Er wurde im September 2002 veröffentlicht. Im Browser-Check 2021 der deutschen Zeitschrift c’t erhielt der Browser eine „gute“ Bewertung beim Schutz der Privatsphäre.",
       },
       {
         _key: "hi",
         _type: "internationalizedArrayTextValue",
         value:
-          "मोज़िला फ़ायरफ़ॉक्स मोज़िला फ़ाउण्डेशन और उसकी सहायक, मोज़िला निगम, द्वारा विण्डोज,मैक ओएस, लिनक्स और एण्ड्रॉयड के लिए विकसित किया गया एक स्वतंत्र और खुला स्रोत वेब ब्राउज़र है। मोज़िला कॉर्पोरेशन एक मुक्त स्रोत सॉफ़्टवेयर समुदाय है जो फ़ायरफ़ॉक्स को प्रबन्धित करती है।यह वेब पेजों को प्रदर्शित करने के लिए गीको प्रतिपादन इंजन का उपयोग करता है, जो वर्तमान और प्रत्याशित वेब मानकों को लागू करता है।",
+          "मोज़िला फ़ायरफ़ॉक्स या केवल फ़ायरफ़ॉक्स, मोज़िला संस्थान और उसके सहायक, मोज़िला निगम, द्वारा विकसित एक निःशुल्क और मुक्तस्रोत वेब ब्राउज़र है। यह विण्डोज, मैक ओएस, लिनक्स और एण्ड्रॉयड के लिए उपलब्ध है। मोज़िला कॉर्पोरेशन एक मुक्त स्रोत सॉफ़्टवेयर समुदाय है जो फ़ायरफ़ॉक्स को प्रबन्धित करती है।यह वेब पेजों को प्रदर्शित करने के लिए गीको प्रतिपादन इंजन का उपयोग करता है, जो वर्तमान और प्रत्याशित वेब मानकों को लागू करता है।",
       },
       {
         _key: "id",
@@ -1979,7 +1924,7 @@ export const browsers: Browser[] = [
         _key: "ru",
         _type: "internationalizedArrayTextValue",
         value:
-          "Mozilla Firefox — свободный браузер на движке Gecko, разработкой и распространением которого занимается Mozilla Corporation. Четвёртый по популярности браузер в мире и первый среди свободного ПО — в марте 2021 года его рыночная доля составила ▼7,49 %.\nВ России Firefox занимает четвёртое место по популярности среди браузеров для ПК с долей 5,26 % пользователей на март 2021 года.",
+          "Firefox — свободный браузер на движке Gecko, разработкой и распространением которого занимается Mozilla Corporation. Четвёртый по популярности браузер в мире и первый среди свободного ПО — в июле 2026 года его рыночная доля составила ▼3,3 %.\nВ России Firefox занимает шестое место по популярности среди браузеров для ПК с долей 3,1 % пользователей на июль 2026 года.",
       },
       {
         _key: "es",
@@ -2030,7 +1975,7 @@ export const browsers: Browser[] = [
       {
         _key: "ru",
         _type: "internationalizedArrayUrlValue",
-        value: "https://ru.wikipedia.org/wiki/Mozilla_Firefox",
+        value: "https://ru.wikipedia.org/wiki/Firefox",
       },
       {
         _key: "es",
@@ -2048,9 +1993,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-14T02:43:20Z",
     _id: "88fe33e4-5b79-43f8-ac01-ed8a4ac68b1b",
-    _rev: "Yys53yHfRp51esCpqKiwst",
+    _rev: "fJk1S8LWBoh0AujytODD71",
     _type: "browser",
-    _updatedAt: "2025-11-28T03:35:52Z",
+    _updatedAt: "2026-11-02T11:11:23Z",
     description: [
       {
         _key: "en",
@@ -2290,7 +2235,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Brave is a free and open-source web browser which was first released in 2016. It is developed by US-based Brave Software, Inc. and based on the Chromium web browser. The browser is marketed as a privacy-focused web browser and includes features such as built-in advertisement blocking, protections against browser fingerprinting and a private browsing mode that integrates the Tor anonymity network. Brave also incorporates its own advertising through a rewards system based on cryptocurrency, which allows users to earn Basic Attention Tokens (BAT) by opting-in to view ads served through its ad network. While Brave has been praised for its privacy protections and features, it has faced criticism over early plans of replacing publisher's ads with its own and missteps surrounding its handling of affiliate links and privacy vulnerabilities in its private browsing mode.",
+          "Brave is a free and open-source web browser which was first released in 2016. It is developed by US-based Brave Software, Inc. and based on the Chromium web browser. Brave is marketed as a privacy-focused web browser and includes features such as built-in advertisement blocking, protections against browser fingerprinting and a private browsing mode that integrates the Tor anonymity network. Brave also incorporates its own advertising through a rewards system based on cryptocurrency, which allows users to earn Basic Attention Tokens (BAT) by opting-in to view ads served through its ad network. While Brave has been praised for its privacy protections and features, it has faced criticism over early plans to replace publisher's ads with its own and missteps surrounding its handling of affiliate links and privacy vulnerabilities in its private browsing mode.",
       },
       {
         _key: "nl",
@@ -2302,7 +2247,7 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Brave est un navigateur web open source gratuit disponible sur Windows, macOS et Linux ainsi que sur iOS et Android. Il a pour objectif de protéger la vie privée de ses utilisateurs en bloquant par défaut les pisteurs et en permettant la navigation privée via le réseau Tor. Le logiciel, fondé sur Chromium, est développé par l’entreprise américaine Brave Software depuis 2016.",
+          "Brave est un navigateur web open source disponible sur Microsoft Windows, macOS et Linux ainsi que sur iOS et Android. Il a pour objectif de protéger la vie privée de ses utilisateurs en bloquant par défaut les pisteurs et en permettant la navigation privée via le réseau Tor. Le logiciel, fondé sur Chromium, est développé par l’entreprise américaine Brave Software depuis 2016.",
       },
       {
         _key: "de",
@@ -2326,13 +2271,13 @@ export const browsers: Browser[] = [
         _key: "ru",
         _type: "internationalizedArrayTextValue",
         value:
-          "Brave — веб-браузер со свободным и открытым исходным кодом на основе веб-браузера Chromium на движке Blink, анонсированный соучредителем корпорации Mozilla Project и создателем JavaScript Бренданом Эйхом. Создатели утверждают, что Brave блокирует трекеры сайтов и удаляет навязчивую интернет-рекламу, повышает уровень приватности в интернете и уменьшает количество передаваемых о потребителях рекламы данных. По данным на 2021-й год, стабильный релиз доступен для iOS, Android, Windows, macOS и Linux.",
+          "Brave — браузер со свободным и открытым исходным кодом на основе веб-браузера Chromium на движке Blink, анонсированный соучредителем корпорации Mozilla Project и создателем JavaScript Бренданом Эйхом. Создатели утверждают, что Brave блокирует трекеры сайтов и удаляет навязчивую интернет-рекламу, повышает уровень приватности в интернете и уменьшает количество передаваемых о потребителях рекламы данных. По данным на 2021 год, стабильный релиз доступен для iOS, Android, Windows, macOS и Linux.",
       },
       {
         _key: "es",
         _type: "internationalizedArrayTextValue",
         value:
-          "Brave es un navegador web de código abierto basado en Chromium, creado por la compañía Brave Software en el año 2016, fundada por el cofundador del Proyecto Mozilla y creador de JavaScript, Brendan Eich.",
+          "Brave es un navegador web de código abierto basado en Chromium, creado por la compañía Brave Software en el año 2016. Dicha compañía fue fundada Brendan Eich, cofundador del Proyecto Mozilla y creador de JavaScript.",
       },
     ],
     vendor: "Brave Software",
@@ -2385,9 +2330,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-07T14:58:45Z",
     _id: "9d3f404f-75ac-4a4f-b72a-aa6189a2a11c",
-    _rev: "ddCziRH2Fm886tLDwkFLSJ",
+    _rev: "fJk1S8LWBoh0AujytODEop",
     _type: "browser",
-    _updatedAt: "2025-12-05T03:39:56Z",
+    _updatedAt: "2026-11-02T11:11:24Z",
     description: [
       {
         _key: "en",
@@ -2665,7 +2610,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Internet Explorer is a retired series of graphical web browsers developed by Microsoft that were used in the Windows line of operating systems. While IE has been discontinued on most Windows editions, it remains supported on certain editions of Windows, such as Windows 10 LTSB/LTSC. Starting in 1995, it was first released as part of the add-on package Plus! for Windows 95 that year. Later versions were available as free downloads or in-service packs and included in the original equipment manufacturer (OEM) service releases of Windows 95 and later versions of Windows. Microsoft spent over US$100 million per year on Internet Explorer in the late 1990s, with over 1,000 people involved in the project by 1999. In 2015, Microsoft Edge was released to succeed Internet Explorer 11 as Microsoft's primary web browser. New feature development for Internet Explorer was discontinued the following year year, and support for the browser officially ended on June 15, 2022, for Windows 10 Semi-Annual Channel (SAC) editions.",
+          "Internet Explorer is a retired series of graphical web browsers developed by Microsoft that were used in the Windows line of operating systems. While IE has been discontinued on most Windows editions, it remains supported on certain editions of Windows, such as Windows 10 LTSB/LTSC. Starting in 1995, it was first released as part of the add-on package Plus! for Windows 95 that year. Later versions were available as free downloads or in-service packs and included in the original equipment manufacturer (OEM) service releases of Windows 95 and later versions of Windows. Microsoft spent over US$100 million per year on Internet Explorer in the late 1990s, with over 1,000 people involved in the project by 1999. In 2015, Microsoft Edge was released to succeed Internet Explorer 11 as Microsoft's primary web browser. New feature development for Internet Explorer was discontinued the following year, and support for the browser officially ended on June 15, 2022, for Windows 10 Semi-Annual Channel (SAC) editions.",
       },
       {
         _key: "nl",
@@ -2677,7 +2622,7 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Internet Explorer, souvent abrégé IE, est un navigateur web ancien développé par la société américaine Microsoft, qui était préinstallé par défaut sur Windows. À partir de la fin des années 1990, il a surpassé Netscape Navigator et a été le navigateur le plus utilisé au monde jusqu'en 2012, atteignant plus de 95 % de part de marché en 2004. Cependant, sa popularité a chuté, atteignant moins de 1 % de part de marché en mars 2021, et il n'est plus activement développé. Microsoft a remplacé Internet Explorer par Microsoft Edge, dont le développement a débuté en 2015, d'abord basé sur EdgeHTML, puis, depuis 2020, sur Chromium.",
+          "Internet Explorer, souvent abrégé IE, est un navigateur web ancien développé par la société américaine Microsoft, qui était préinstallé par défaut sur Microsoft Windows. À partir de la fin des années 1990, il a surpassé Netscape Navigator et a été le navigateur le plus utilisé au monde jusqu'en 2012, atteignant plus de 95 % de part de marché en 2004. Cependant, sa popularité a chuté, atteignant moins de 1 % de part de marché en mars 2021, et il n'est plus activement développé. Microsoft a remplacé Internet Explorer par Microsoft Edge, dont le développement a débuté en 2015, d'abord basé sur EdgeHTML, puis, depuis 2020, sur Chromium.",
       },
       {
         _key: "de",
@@ -2707,7 +2652,7 @@ export const browsers: Browser[] = [
         _key: "es",
         _type: "internationalizedArrayTextValue",
         value:
-          'Internet Explorer fue una serie de navegadores web gráficos desarrollado por Microsoft para el sistema operativo Microsoft Windows desde 1995. Se lanzó por primera vez como parte del paquete complementario "Plus!" para Windows 95 ese año.',
+          'Internet Explorer es una serie descontinuada de navegadores web gráficos desarrollado por Microsoft para el sistema operativo Microsoft Windows desde 1995. Se lanzó por primera vez como parte del paquete complementario "Plus!" para Windows 95 ese año.',
       },
     ],
     vendor: "Microsoft",
@@ -2758,9 +2703,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-07T15:27:41Z",
     _id: "c384ba9c-d502-4946-99a2-734b295088aa",
-    _rev: "3SXpP2peasnamEPCScEZOT",
+    _rev: "quA1mpRTh4J5JYm34Lwzad",
     _type: "browser",
-    _updatedAt: "2025-09-17T03:26:17Z",
+    _updatedAt: "2026-11-22T11:28:14Z",
     description: [
       {
         _key: "en",
@@ -3169,7 +3114,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Safari is a web browser developed by Apple. It is built into several of Apple's operating systems, including macOS, iOS, iPadOS, and visionOS, and uses Apple's open-source browser engine WebKit, which was derived from KHTML.",
+          "Safari is a web browser developed by Apple. It is built into several of Apple's operating systems, including macOS, iOS, iPadOS, and visionOS, and uses Apple's open-source browser engine WebKit, which was derived from KHTML. It is the second most-used browser in the world, after Google Chrome.",
       },
       {
         _key: "nl",
@@ -3181,7 +3126,7 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Safari est un navigateur web pour macOS, iPadOS et iOS développé par Apple, dont le moteur de rendu HTML WebKit est fondé sur KHTML.",
+          "Safari est un navigateur web pour macOS, iPadOS et iOS développé par Apple.",
       },
       {
         _key: "de",
@@ -3205,13 +3150,13 @@ export const browsers: Browser[] = [
         _key: "ru",
         _type: "internationalizedArrayTextValue",
         value:
-          "Safari — веб-браузер, разработанный корпорацией Apple и входящий в состав macOS и iOS. По состоянию на февраль 2019, занимает второе место по числу пользователей в мире. В России браузер менее популярен: он занимает третью позицию c ▲ 9,01 % пользователей.",
+          "Safari — браузер, разработанный корпорацией Apple и входящий в состав macOS и iOS. По состоянию на февраль 2026 года занимает второе место по числу пользователей в мире. В России браузер менее популярен: он занимает третью позицию c 7,2 % пользователей.",
       },
       {
         _key: "es",
         _type: "internationalizedArrayTextValue",
         value:
-          "Safari es un navegador web de código cerrado desarrollado por Apple Inc. Está disponible para macOS, iPadOS e iOS, y de 2007 a 2012, estuvo disponible para Windows.",
+          "Safari es un safari web de código cerrado desarrollado por Apple Inc. Está disponible para macOS, iPadOS e iOS, y de 2007 a 2012, estuvo disponible para Windows.",
       },
     ],
     vendor: "Apple",
@@ -3262,9 +3207,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-09-27T09:12:32Z",
     _id: "c4aa2b42-df97-48ff-a80a-7c08653965b3",
-    _rev: "gqpUrOYcDmwy6M0j0Z7wVu",
+    _rev: "IdUDaF4RpLBHqHruQMB0tU",
     _type: "browser",
-    _updatedAt: "2025-12-05T03:39:59Z",
+    _updatedAt: "2026-11-24T13:45:48Z",
     color: {
       _type: "color",
       alpha: 1,
@@ -3869,7 +3814,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Google Chrome is a cross-platform web browser developed by Google. It was launched in 2008 for Microsoft Windows, built with free software components from Apple WebKit and Mozilla Firefox. Versions were later released for Linux, macOS, iOS, iPadOS, and also for Android, where it is the default browser. The browser is also the main component of ChromeOS, on which it serves as the platform for web applications.",
+          "Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Linux, macOS, iOS, iPadOS, and Android were later released, and Chrome became the default browser on Android devices. It is also the main component of ChromeOS, on which it serves as the platform for web applications.",
       },
       {
         _key: "nl",
@@ -3881,13 +3826,13 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Chrome est un navigateur web propriétaire développé par Google depuis 2008, basé sur le projet libre Chromium fonctionnant sous Windows, macOS, Linux, Android et iOS.",
+          "Google Chrome est un navigateur web propriétaire développé par Google depuis 2008.",
       },
       {
         _key: "de",
         _type: "internationalizedArrayTextValue",
         value:
-          "Google Chrome ist ein Webbrowser des US-amerikanischen Unternehmens Google LLC. Er ist seit Mai 2012 der weltweit am weitesten verbreitete Browser.",
+          "Google Chrome ist ein Webbrowser des US-amerikanischen Unternehmens Google LLC. Er ist seit Mai 2012 der weltweit am weitesten verbreitete Browser, im Oktober 2025 lag der Verbreitungsgrad bei 73 %.",
       },
       {
         _key: "hi",
@@ -3911,13 +3856,13 @@ export const browsers: Browser[] = [
         _key: "es",
         _type: "internationalizedArrayTextValue",
         value:
-          "Google Chrome es un navegador web de código cerrado desarrollado por Google, aunque derivado de proyectos de código abierto. Está disponible gratuitamente. El nombre del navegador deriva del término en inglés usado para el marco de la interfaz gráfica de usuario («chrome»).",
+          "Google Chrome es un navegador web de código cerrado desarrollado por Google, aunque derivado de proyectos de código abierto, está disponible gratuitamente. El nombre del navegador deriva del término en inglés usado para el marco de la interfaz gráfica de usuario («chrome»).",
       },
       {
         _key: "sw",
         _type: "internationalizedArrayTextValue",
         value:
-          "Google Chrome ni kivinjari wavuti kilichotengenezwa na Google LLC. Iliyotolewa mara ya kwanza mwezi Septemba 2008, kwa ajili ya Microsoft Windows, na baadaye ikafikishwa kwenye Linux, MacOS, iOS na Android.",
+          "Google Chrome ni kivinjari wavuti kilichotengenezwa na Google LLC kwa ajili ya Microsoft Windows, na baadaye ikafikishwa kwenye Linux, MacOS, iOS na Android.",
       },
     ],
     vendor: "Google",
@@ -3974,9 +3919,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-09-27T09:26:18Z",
     _id: "e2ebb783-874b-497f-b90f-0d17956d8842",
-    _rev: "Ohfw11ZYE0auC97uNRiwqc",
+    _rev: "nOyep8goRLaUa6CVTI98mD",
     _type: "browser",
-    _updatedAt: "2025-12-02T03:40:32Z",
+    _updatedAt: "2026-11-02T11:11:35Z",
     color: {
       _type: "color",
       alpha: 1,
@@ -4322,48 +4267,6 @@ export const browsers: Browser[] = [
         value:
           "Microsoft Edge is a proprietary cross-platform web browser created by Microsoft and based on the Chromium open-source project, superseding Edge Legacy. In Windows 11, Edge is the only browser available from Microsoft. However, a bypass is available to open Internet Explorer.",
       },
-      {
-        _key: "nl",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Microsoft Edge is een webbrowser ontwikkeld door Microsoft en inbegrepen in Windows 10, Windows 10 Mobile en Xbox One. Microsoft Edge is de opvolger van Internet Explorer en vervangt deze als de standaard webbrowser op alle apparaten. Volgens Microsoft is het een lichtgewicht webbrowser met een layout-engine die gebouwd is overeenkomstig met de webstandaarden. De browser bevat nieuwe features, waaronder integratie met Cortana, notitiehulpmiddelen en een leesmodus.",
-      },
-      {
-        _key: "fr",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Microsoft Edge est un navigateur web propriétaire développé par la société américaine Microsoft depuis 2015, et basé sur Chromium depuis 2020. Il fut conçu pour remplacer Internet Explorer. Edge est installé par défaut avec Windows 10 et Windows 11, et est disponible également sur macOS et Linux, ainsi que sur mobile avec des versions Android et iOS.",
-      },
-      {
-        _key: "de",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Microsoft Edge ist ein Webbrowser des Softwareherstellers Microsoft. Er wurde am 29. Juli 2015 mit Windows 10 veröffentlicht und hat dort den Internet Explorer als Standardbrowser ersetzt; der mittlerweile Chromium-basierte Edge ist der vorinstallierte Standard-Browser in Windows 10 ab Version 20H2 und Windows 11, sowie durch automatische Updates vom April 2021 auch in früheren Windows-Versionen.",
-      },
-      {
-        _key: "hi",
-        _type: "internationalizedArrayTextValue",
-        value:
-          'माइक्रोसॉफ्ट ने अपने नए वेब ब्राउजर का नाम एज रखा है। माइक्रोसॉफ्ट एज "(या बस एज)" एक मालिकाना, क्रॉस-प्लेटफॉर्म वेब ब्राउज़र द्वारा बनाया गया है माइक्रोसॉफ्ट। इसे पहली बार 2015 में विंडोज 10 और एक्सबॉक्स वन के हिस्से के रूप में जारी किया गया था और बाद में पोर्टेड को Google के क्रोमियम ओपन-सोर्स प्रोजेक्ट: एंड्रॉइड और आईओएस',
-      },
-      {
-        _key: "id",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Microsoft Edge, awalnya dikembangkan di bawah nama kode Project Spartan, adalah peramban web yang dikembangkan oleh Microsoft dan termasuk dalam sistem operasi Windows. Resmi dirilis pada tanggal 29 Juli 2015, peramban ini menggantikan Internet Explorer sebagai peramban baku pada Windows 10. Hal ini juga akan menjadi peramban baku dari rilis yang akan datang dari Windows 10 untuk telepon cerdas dan tablet kecil. Microsoft Edge kini juga sudah tersedia untuk platform Android dan iOS.",
-      },
-      {
-        _key: "ru",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Microsoft Edge — браузер компании Microsoft, впервые выпущенный в 2015 году одновременно с первой версией Windows 10. Пришёл на замену Internet Explorer, который тем не менее, остался в составе ОС для обеспечения совместимости корпоративных приложений. Поначалу работал на собственном движке EdgeHTML, однако позднее Microsoft решила перейти на решения предоставляемые Chromium, в надежде нарастить рыночную долю браузера и обеспечить совместимость с его богатой библиотекой расширений.",
-      },
-      {
-        _key: "es",
-        _type: "internationalizedArrayTextValue",
-        value:
-          "Microsoft Edge es un navegador web de código cerrado desarrollado por Microsoft, basado en Chromium de Google. Fue lanzado por primera vez para Windows 10 y Xbox One en julio de 2015, luego para Android e iOS en octubre de 2017, para macOS en mayo de 2019, en Windows 7, 8 y 8.1 en enero de 2020 y para GNU/Linux en octubre de 2020.",
-      },
     ],
     vendor: "Microsoft",
     wikipediaUrl: [
@@ -4372,50 +4275,15 @@ export const browsers: Browser[] = [
         _type: "internationalizedArrayUrlValue",
         value: "https://en.wikipedia.org/wiki/Microsoft_Edge",
       },
-      {
-        _key: "nl",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://nl.wikipedia.org/wiki/Microsoft_Edge",
-      },
-      {
-        _key: "fr",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://fr.wikipedia.org/wiki/Microsoft_Edge",
-      },
-      {
-        _key: "de",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://de.wikipedia.org/wiki/Microsoft_Edge",
-      },
-      {
-        _key: "hi",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%9C",
-      },
-      {
-        _key: "id",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://id.wikipedia.org/wiki/Microsoft_Edge",
-      },
-      {
-        _key: "ru",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://ru.wikipedia.org/wiki/Microsoft_Edge",
-      },
-      {
-        _key: "es",
-        _type: "internationalizedArrayUrlValue",
-        value: "https://es.wikipedia.org/wiki/Microsoft_Edge",
-      },
     ],
     youtubeId: "Yuo15bhxryc",
   },
   {
     _createdAt: "2023-10-19T15:50:38Z",
     _id: "f093178f-bfba-4391-8078-6f979c75630d",
-    _rev: "eW5Qyj8mJaXpnFmnCxQp5F",
+    _rev: "2ZJhe3iHpi3qZtnuRhdprW",
     _type: "browser",
-    _updatedAt: "2025-12-13T03:38:15Z",
+    _updatedAt: "2026-11-02T11:11:36Z",
     description: [
       {
         _key: "en",
@@ -4936,7 +4804,7 @@ export const browsers: Browser[] = [
         _key: "en",
         _type: "internationalizedArrayTextValue",
         value:
-          "Vivaldi is a Norwegian freeware, cross-platform web browser with a built-in email client developed by Vivaldi Technologies; the company was founded by Tatsuki Tomita and Jon Stephenson von Tetzchner, who was the co-founder and CEO of Opera Software. Vivaldi was initially released on 27 January 2015.",
+          "Vivaldi is a Norwegian-Icelandic freeware, cross-platform web browser with a built-in email client developed by Vivaldi Technologies. The company is employee-owned. Vivaldi was founded by Tatsuki Tomita and Jon Stephenson von Tetzchner, who was the co-founder and CEO of Opera Software. Vivaldi was initially released on 27 January 2015.",
       },
       {
         _key: "nl",
@@ -4948,7 +4816,7 @@ export const browsers: Browser[] = [
         _key: "fr",
         _type: "internationalizedArrayTextValue",
         value:
-          "Vivaldi est un navigateur web propriétaire disponible sur Windows, macOS, iOS, Linux, Android et Android Automotive, développé depuis 2015 par l’entreprise norvégienne Vivaldi Technologies, fondée par le co-créateur d'Opera, Jon Stephenson von Tetzchner. Il est construit sur Chromium.",
+          "Vivaldi est un navigateur web propriétaire disponible sur Microsoft Windows, macOS, iOS, Linux, Android et Android Automotive, développé depuis 2015 par l’entreprise norvégienne Vivaldi Technologies, fondée par le co-créateur d'Opera, Jon Stephenson von Tetzchner. Il est construit sur Chromium.",
       },
       {
         _key: "de",
@@ -4966,7 +4834,7 @@ export const browsers: Browser[] = [
         _key: "ru",
         _type: "internationalizedArrayTextValue",
         value:
-          "Vivaldi — интернет-браузер, созданный компанией Vivaldi Technologies на основе движка Blink. Первая тестовая версия стала доступна 27 января 2015 года. В браузер включены многие возможности, присутствовавшие в браузере Opera до 12 версии (включительно).",
+          "Vivaldi — бесплатный кроссплатформенный браузер со встроенным почтовым клиентом, разработанный компанией Vivaldi Technologies на основе движка Blink. В свою очередь Vivaldi Technologies создана Тацуки Томитой и Джоном Стефенсоном фон Тецшнером, который был соучредителем и генеральным директором Opera Software. Vivaldi был выпущен 27 января 2015 года. Первая тестовая версия стала доступна 27 января 2015 года. В браузер включены многие возможности, присутствовавшие в браузере Opera до 12 версии (включительно).",
       },
       {
         _key: "es",
