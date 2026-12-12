@@ -62,14 +62,14 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-23T06:52:17Z",
     _id: "df47bd5d-957d-470f-b972-dc79e44b6ec3",
-    _rev: "CHubbHSqnQHNcdj4OlE7AQ",
+    _rev: "CeKfyuPEESCUQX4Lslf8xD",
     _type: "release",
-    _updatedAt: "2026-11-23T12:47:19Z",
+    _updatedAt: "2026-12-12T18:17:03Z",
     browser: {
       _ref: "278c02c3-76d4-4011-a543-39ca003ff1ee",
       _type: "reference",
     },
-    currentVersion: "158",
+    currentVersion: "159",
     downloadUrl: "https://www.chromium.org/getting-involved/download-chromium/",
     oses: [
       {
@@ -111,14 +111,14 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-14T02:45:47Z",
     _id: "f3feab0b-20a2-4397-9458-bf579d5fd7ea",
-    _rev: "LRJogjSVBqTTsQycb39Hrz",
+    _rev: "PzETao3U8VmidxMr0kAIwG",
     _type: "release",
-    _updatedAt: "2026-11-23T12:47:21Z",
+    _updatedAt: "2026-12-12T18:17:04Z",
     browser: {
       _ref: "88fe33e4-5b79-43f8-ac01-ed8a4ac68b1b",
       _type: "reference",
     },
-    currentVersion: "158",
+    currentVersion: "159",
     downloadUrl: "https://brave.com/download",
     oses: [
       {
@@ -176,15 +176,15 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-05T15:07:57Z",
     _id: "fbc81068-bd70-434f-a3cf-4c6a8b0a5bac",
-    _rev: "RsalDRyQjjFSm3a9DeUJ0d",
+    _rev: "CeKfyuPEESCUQX4Lslf93q",
     _type: "release",
-    _updatedAt: "2026-12-05T11:59:51Z",
+    _updatedAt: "2026-12-12T18:17:05Z",
     browser: {
       _ref: "c4aa2b42-df97-48ff-a80a-7c08653965b3",
       _type: "reference",
     },
     currentUsage: 24.526823999999998,
-    currentVersion: "158",
+    currentVersion: "159",
     downloadUrl: "https://www.google.com/chrome/",
     oses: [
       {
@@ -250,15 +250,15 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-19T15:50:30Z",
     _id: "2e7a7bed-6a90-4ffc-8230-32bd93fa28d9",
-    _rev: "9Nb2eVMmn7sH2u7ZAl8HvV",
+    _rev: "CeKfyuPEESCUQX4Lslf9JJ",
     _type: "release",
-    _updatedAt: "2026-12-05T11:59:52Z",
+    _updatedAt: "2026-12-12T18:17:06Z",
     browser: {
       _ref: "e2ebb783-874b-497f-b90f-0d17956d8842",
       _type: "reference",
     },
     currentUsage: 4.723768,
-    currentVersion: "158",
+    currentVersion: "159",
     downloadUrl: "https://www.microsoft.com/edge/download",
     oses: [
       {
@@ -359,15 +359,15 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-08T06:17:00Z",
     _id: "1c22de35-cd2a-42b5-9f1a-1dd4a604e0fc",
-    _rev: "RsalDRyQjjFSm3a9DeUKIl",
+    _rev: "CeKfyuPEESCUQX4Lslf9S9",
     _type: "release",
-    _updatedAt: "2026-12-05T11:59:55Z",
+    _updatedAt: "2026-12-12T18:17:07Z",
     browser: {
       _ref: "5bf6e125-2a7f-4912-8dfb-bdf9e521b5e0",
       _type: "reference",
     },
     currentUsage: 2.0560959999999997,
-    currentVersion: "161",
+    currentVersion: "162",
     downloadUrl: "https://www.mozilla.org/firefox/all",
     oses: [
       {
@@ -460,15 +460,15 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-19T15:48:43Z",
     _id: "408db807-e80b-4de9-bc66-0924050c066d",
-    _rev: "RsalDRyQjjFSm3a9DeUKo7",
+    _rev: "UTHPsT415MYnGeKO0riTKj",
     _type: "release",
-    _updatedAt: "2026-12-05T11:59:56Z",
+    _updatedAt: "2026-12-12T18:17:08Z",
     browser: {
       _ref: "07a00872-21f9-4a4d-81d4-51d42cf2491f",
       _type: "reference",
     },
     currentUsage: 0.667856,
-    currentVersion: "140",
+    currentVersion: "142",
     downloadUrl: "https://www.opera.com/download",
     oses: [
       {
