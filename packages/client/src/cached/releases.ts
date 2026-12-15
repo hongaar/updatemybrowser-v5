@@ -317,15 +317,15 @@ export const releases: Release[] = [
   {
     _createdAt: "2023-10-19T15:49:54Z",
     _id: "8ffd40de-2359-4baa-bfba-90a5c37d920e",
-    _rev: "RsalDRyQjjFSm3a9DeUJuN",
+    _rev: "20HsTTwOkp27gHaDQjWdXD",
     _type: "release",
-    _updatedAt: "2026-12-05T11:59:53Z",
+    _updatedAt: "2026-12-15T23:09:52Z",
     browser: {
       _ref: "c384ba9c-d502-4946-99a2-734b295088aa",
       _type: "reference",
     },
     currentUsage: 2.7877359999999998,
-    currentVersion: "27.2",
+    currentVersion: "27.3",
     downloadUrl: "https://support.apple.com/downloads/safari",
     oses: [
       {
