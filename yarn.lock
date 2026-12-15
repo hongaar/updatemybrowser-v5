@@ -5565,9 +5565,9 @@ __metadata:
   linkType: hard
 
 "caniuse-lite@npm:^1.0.0, caniuse-lite@npm:^1.0.30001406, caniuse-lite@npm:^1.0.30001538, caniuse-lite@npm:^1.0.30001541":
-  version: 1.0.30001829
-  resolution: "caniuse-lite@npm:1.0.30001829"
-  checksum: 10/102183cc412ca790397dcd929f11c37b4b16d51dbaffee5e8d918dd72d6f3837146bbdb3835e249ff0f27c846cd986e37ad08d3fe8a61f3aa935bda165b9900d
+  version: 1.0.30001834
+  resolution: "caniuse-lite@npm:1.0.30001834"
+  checksum: 10/32c2ab7a8f3a156b9a0e8e01becb4071bc9a1da096f87e1cddef45260c904a5a5b5fd5fef7c9d026901587db13e5f1cf6c189772d095a2cfe144e46d3845925d
   languageName: node
   linkType: hard
 
