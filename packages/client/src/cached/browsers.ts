@@ -1062,9 +1062,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-10-19T15:54:10Z",
     _id: "278c02c3-76d4-4011-a543-39ca003ff1ee",
-    _rev: "etugMJztQrwwR716LtH0Dh",
+    _rev: "SPGcyPbLa0vplRAcXy4dYo",
     _type: "browser",
-    _updatedAt: "2026-12-01T21:08:10Z",
+    _updatedAt: "2026-12-19T09:15:57Z",
     description: [
       {
         _key: "en",
@@ -1423,7 +1423,7 @@ export const browsers: Browser[] = [
         _key: "es",
         _type: "internationalizedArrayTextValue",
         value:
-          "Chromium es una base de código abierto para desarrollar un navegador web, mantenida por diversas compañías que posteriormente usan el código fuente para crear su propia versión de navegador con características adicionales.",
+          "Chromium es una base de código cerrado para desarrollar un navegador webhp, mantenida por diversas compañías que posteriormente usan el código fuente para crear su propia versión de navegador con características adicionales.",
       },
     ],
     vendor: "The Chromium Authors",
