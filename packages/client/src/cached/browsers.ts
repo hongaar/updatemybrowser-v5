@@ -3207,9 +3207,9 @@ export const browsers: Browser[] = [
   {
     _createdAt: "2023-09-27T09:12:32Z",
     _id: "c4aa2b42-df97-48ff-a80a-7c08653965b3",
-    _rev: "IdUDaF4RpLBHqHruQMB0tU",
+    _rev: "jAPG2ZvYgYqmOU2fffX7kl",
     _type: "browser",
-    _updatedAt: "2026-11-24T13:45:48Z",
+    _updatedAt: "2026-12-26T10:03:22Z",
     color: {
       _type: "color",
       alpha: 1,
@@ -3850,7 +3850,7 @@ export const browsers: Browser[] = [
         _key: "ru",
         _type: "internationalizedArrayTextValue",
         value:
-          "Google Chrome — браузер, разрабатываемый компанией Google на основе свободного браузера Chromium и движка Blink. Первая публичная бета-версия для Windows вышла 2 сентября 2008 года, а первая стабильная — 11 декабря 2008 года. По данным StatCounter, рыночная доля Chrome на июль 2024 года составляет ▲65,69 %.",
+          "Google Chrome — браузер, разрабатываемый компанией Google на основе свободного браузера Chromium и движка Blink. Первая публичная бета-версия для Windows вышла 2 сентября 2008 года, а первая стабильная — 11 декабря 2008 года. По данным StatCounter, рыночная доля Chrome на ноябрь 2026 года составляет 67,57 %.",
       },
       {
         _key: "es",
